@@ -1,0 +1,6 @@
+{
+  "name": "Quiz Master – AMC Engineering College",
+  "description": "Online quiz, timed assessment, leaderboard, and faculty management system built for AMC Engineering College, complete with a downloadable Java 21 Spring Boot & MySQL 8 project blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
